@@ -106,14 +106,14 @@ export declare const STARTING_VALUES: WelteT98Instrument;
  * consensus only once the between-roll spread supports one, which is a question
  * the fit answers rather than a decision taken in advance.
  */
-export declare const GENUINE: Readonly<Partial<Record<GenuineRoll | "consensus", WelteT98Instrument>>>;
+export declare const GENUINE: Readonly<Partial<Record<"consensus" | GenuineRoll, WelteT98Instrument>>>;
 /**
  * Fitted so that the green code of a pair reproduces the fitted T-100 emulator's
  * travel for its red copy. **Empty until the fit has been run.** A derived
  * instrument fitted on one pair is a fit to one editor's work on one roll, so it
  * is named for its pair and must never be generalised.
  */
-export declare const DERIVED: Readonly<Partial<Record<DerivedPair, WelteT98Instrument>>>;
+export declare const DERIVED: Readonly<Partial<Record<"225", WelteT98Instrument>>>;
 /** Every set of constants that exists, whatever it rests on. */
 export declare const instrumentsT98: () => readonly WelteT98Instrument[];
 export declare function instrumentT98Of(name: WelteT98InstrumentName): WelteT98Instrument | undefined;

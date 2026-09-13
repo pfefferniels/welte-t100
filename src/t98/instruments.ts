@@ -36,6 +36,7 @@
 
 import type { HalfProvenance } from "../core/provenance.ts";
 import type { Half, Parameters } from "../core/types.ts";
+import { DERIVED_DATA, GENUINE_DATA } from "./instruments.data.ts";
 
 /** A green roll carrying a drawn nuance line, by its Welte number. */
 export type GenuineRoll = "184" | "942" | "1322" | "1843" | "2441" | "3493" | "3845" | "4093";
@@ -190,7 +191,7 @@ export const STARTING_VALUES: WelteT98Instrument = {
  * consensus only once the between-roll spread supports one, which is a question
  * the fit answers rather than a decision taken in advance.
  */
-export const GENUINE: Readonly<Partial<Record<GenuineRoll | "consensus", WelteT98Instrument>>> = {};
+export const GENUINE = GENUINE_DATA;
 
 /**
  * Fitted so that the green code of a pair reproduces the fitted T-100 emulator's
@@ -198,7 +199,7 @@ export const GENUINE: Readonly<Partial<Record<GenuineRoll | "consensus", WelteT9
  * instrument fitted on one pair is a fit to one editor's work on one roll, so it
  * is named for its pair and must never be generalised.
  */
-export const DERIVED: Readonly<Partial<Record<DerivedPair, WelteT98Instrument>>> = {};
+export const DERIVED = DERIVED_DATA;
 
 /** Every set of constants that exists, whatever it rests on. */
 export const instrumentsT98 = (): readonly WelteT98Instrument[] => [

@@ -33,6 +33,7 @@
  * it at all. It is a separate arm of the union rather than a placeholder inside
  * `genuine` so that nothing can read it as a measurement of a green instrument.
  */
+import { DERIVED_DATA, GENUINE_DATA } from "./instruments.data.js";
 /**
  * §6.1's starting values, per half. Every level is at a hook of 0.5 and α = 1 and
  * moves with the hook a fit finds; every conductance carries the green paper
@@ -128,14 +129,14 @@ export const STARTING_VALUES = {
  * consensus only once the between-roll spread supports one, which is a question
  * the fit answers rather than a decision taken in advance.
  */
-export const GENUINE = {};
+export const GENUINE = GENUINE_DATA;
 /**
  * Fitted so that the green code of a pair reproduces the fitted T-100 emulator's
  * travel for its red copy. **Empty until the fit has been run.** A derived
  * instrument fitted on one pair is a fit to one editor's work on one roll, so it
  * is named for its pair and must never be generalised.
  */
-export const DERIVED = {};
+export const DERIVED = DERIVED_DATA;
 /** Every set of constants that exists, whatever it rests on. */
 export const instrumentsT98 = () => [
     ...Object.values(GENUINE),
