@@ -1,6 +1,6 @@
 {
   "name": "welte-mignon-emulator",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "type": "module",
   "description": "The expression mechanism of a Welte-Mignon: the take-up spool, the nuancing bellows and the pedals, with the latching relay of the T-100 and the duration-coded relay of the T-98 in front of them.",
   "repository": {
