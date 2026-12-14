@@ -1,6 +1,6 @@
 {
   "name": "welte-mignon-emulator",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "type": "module",
   "description": "The expression mechanism of a Welte-Mignon: the take-up spool, the nuancing bellows and the pedals, with the latching relay of the T-100 and the duration-coded relay of the T-98 in front of them.",
   "repository": {
@@ -34,7 +34,8 @@
     "build": "rm -rf dist && tsc -p tsconfig.build.json",
     "check": "tsc --noEmit",
     "test": "node --test",
-    "prepublishOnly": "npm run check && npm test && npm run build"
+    "prepublishOnly": "npm run check && npm test && npm run build",
+    "regulate": "node scripts/regulate.ts"
   },
   "devDependencies": {
     "@types/node": "^24.0.0",

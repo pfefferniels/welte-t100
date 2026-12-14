@@ -18,6 +18,9 @@ repository's reading and is marked as such. The measurements made on roll 3309 a
 | Gottschewski 2024 | Hermann Gottschewski, „Insights to the Editing Process of the Dynamics and Pedalling on Welte Mignon Piano Rolls", 3rd Global Piano Roll Meeting, Sydney, 26 July 2024. Recording <https://www.youtube.com/watch?v=lNn3OrWgGgM>, his talk 01:27–23:00, questions to about 28:30, cited by timestamp. Slides <http://fusehime.c.u-tokyo.ac.jp/gottschewski/doc/sydney2024.pptx>, cited by slide number. |
 | Schmitz 1981 | Hans-W. Schmitz, „Welte-Mignon und Hupfeld DEA. Zwei Reproduktionssysteme in Konkurrenz", *Das Mechanische Musikinstrument* Nr. 19 (1981), pp. 3–10, with ten figures (Bild 1–10). Scan at `~/Projects/dmm/schmitz1981.pdf`, read off the page images since the OCR layer garbles the figures. Gottschewski's authority for the function of the dynamics tracks (1996, p. 28 n. 25), for the two mezzoforte positions (p. 29 n. 29) and for reading the drawn lines as bellows movement (2024, 08:01). Schmitz names neither Hagmann nor the relay and does not draw it („Auf eine Darstellung der kompletten Konstruktionsmerkmale sei hier verzichtet", p. 3). |
 | Skala-Rolle 98 | *Beschreibung der verschiedenen Funktionen der Welte-Mignon-Skala-Rolle 98*, Welte's own booklet reprinted after Schmitz's article, pp. 11–15 of the same scan, twelve sections and a factory cross-section of the expression box. It describes the green 98-track instrument (its §10 rewinds by a long hole on the forzando-piano track, its §12 has the automatic mercury-contact motor switch, its §1b has the T-98 tempo dial), so its track positions do not apply to the T-100. Its nuancing controls do, on Hagmann's authority that the nuancing unit was built the same for both scales (p. 96). |
+| Skala-Rolle 100 | *Beschreibung der verschiedenen Funktionen der Welte-Mignon-Skala-Rolle 100*, Welte's booklet to the T-100 roll, Hagmann's Welte 17. Pages 1 and 4–15 and the scheme survive, pp. 2–3 and the text after p. 15 are lost in both copies: scans by Mark Reinhart, Facebook group „Player Piano Talk", 11 July 2024, and pp. 12–13 from Bruce Welch's cleaned PDF, *Mechanical Music Digest* 2024.07.12.02. Cited by section. Its §§3–7 are the nuancing controls, each with the screw or bore that trims it. |
+| Licensee test roll | Welte-Mignon (Licensee) test roll, Denis Condon Collection, Stanford; Craig Sapp's scan `licensee-welte_mignon_test_roll` with his hole analysis of 10 January 2018 (300.25 rows per inch, average hole 23.62 px), and the roll's one-page instruction sheet, „Welte-Mignon Test Roll Instructions", tests 1–18. Its tests 4–13 are Welte's controls in Welte's order, laid out for the 98-track Licensee bar; `src/t100/skalarolle.ts` maps them. |
+| Stanford red test roll | Craig Sapp's `redwelte-test_roll`, Condon Collection, a Monteur-Rolle T 100 captioned „Welte-Mignon modified test-roll. This roll cannot be used to adjust the Mignon expression mechanism". It carries control 1 (1C at 213.4 mm and c1 at 1676.1 mm from the first hole: 1462.7 mm in Welte's half minute), the silent function check 0, control 2a and the rewind, and nothing from control 3 on. |
 | Hagemann 2001 | Reinhard Hagemann, „Einstellanleitung für Welte-Mignon", *Das Mechanische Musikinstrument* 80 (2001), pp. 25–27. |
 | DRP 162708 | M. Welte & Söhne, *Vorrichtung an mechanischen Tasteninstrumenten zur Abstufung des Tastenanschlages*, filed 20 May 1904, patented from 21 May 1904, issued 25 September 1905. Scan with drawing sheet at <https://www.welte-mignon.de/wiki/_media/de162708.pdf>. The US equivalent is US 1,008,291 (Edwin Welte and Karl Bockisch, filed 17 August 1904, granted 7 November 1911). The number 1,009,291 that circulates is an unrelated patent. |
 | GB 185,380 | M. Welte & Söhne, *Improvements in and connected with Means for Controlling Expression in Automatic Musical Instruments, Piano Players and the like*, convention date Germany 29 August 1921, accepted 9 November 1922, <https://www.welte-mignon.de/wiki/_media/gb185380.pdf>. The British equivalent of DRP 412 965 (filed 30 August 1921, published 4 May 1925), which Schmitz cites for the rolls with drawn lines and Hagmann lists as Welte 1921.1. |
@@ -621,8 +624,9 @@ velocity, which is a property of the piano. On roll 3309 midi2exp's published co
 ## 11. What no source gives
 
 - Any duration in seconds for a nuancing movement of a regulated T-100 from Welte or Hagmann.
-  Every Anhang 12 timing is a distance between marker tones on the Skalarolle, and a scan of Welte
-  17 would yield controls 2b, 3, 4a and 5 in roll steps.
+  Every Anhang 12 timing is a distance between marker tones on the Skalarolle. No red Skalarolle
+  with controls 2b to 7 has been scanned; the Licensee test roll carries them, and §12 reads the
+  durations off it.
 - Any vacuum figure for the piano, any reservoir volume or spring rate, any bore dimension.
 - Any figure for where mezzoforte sits, or for the separation of its two arrest levels.
 - Any statement relating the mechanism to the printed P.P., M.F. and F.F. scale on the roll.
@@ -632,6 +636,61 @@ velocity, which is a property of the piano. On roll 3309 midi2exp's published co
 - Any dimension of the expression bellows, or a captioned photograph of a red Welte expression box.
 - A source for Schmitz's statement about the pens, the roll numbers of his two excerpts with lines
   (Bild 3, 5A), and the German text of DRP 412 965 beyond its claims.
-- The T-100 scale-roll booklet itself (Hagmann's Welte 17). The reprint in the Schmitz scan is the
-  T-98's, and Schmitz warns that adjustments exist „die weder aus der Kunden- oder Monteurskalarolle
-  noch aus der firmenseitigen Erläuterungsschrift ersichtlich sind" (1981, p. 9).
+- The whole of the T-100 scale-roll booklet (Hagmann's Welte 17): pp. 2–3 and everything after
+  p. 15 are lost in both surviving copies. Schmitz warns that adjustments exist „die weder aus der
+  Kunden- oder Monteurskalarolle noch aus der firmenseitigen Erläuterungsschrift ersichtlich sind"
+  (1981, p. 9).
+- The hole lengths of a red Skalarolle. The Licensee's are its own punches, and §6, the control
+  most sensitive to them, was regulated on 2.8 mm holes that run 75 ms.
+
+## 12. The Skalarolle T 100, and the instrument regulated to it
+
+Welte's booklet states each nuancing control as a relation between the bellows and the roll, and
+names the screw that trims it (Skala-Rolle 100):
+
+| § | Requirement | Trimmed by |
+| --- | --- | --- |
+| 3 | the pin „gerade berührt" the hook when the tone sounds; at rest again when the next one does | „Crescendo-F" (98), „Crescendo-P" (100) |
+| 4 | each of four forzando movements comes „gerade in Höhe des Mezzoforte-Hakens" and returns to rest | „Forzando-F" (99), „Forzando-P" (96) |
+| 4 | from full closure a long forzando-piano opens it at once, a short one halts „einige mm" before rest, three short ones open it just at the third | „Forzando-P", Entziehungsloch (29) |
+| 5 | first tone fortissimo, the next three pianissimo | the small bellows' felt (97) |
+| 6 | six short forzando punches, the mezzoforte bellows held down by hand: the sixth just touches the hook, the fifth does not | Entziehungsloch of the forzando membrane (20) |
+| 7 | the hook falls back while the pin presses on it | — |
+
+Hagmann's Anhang 12 paraphrases these and adds the Monteur-Rolle's controls (2b, 4b's „sechs noch
+kürzere" punches that must not move the bellows, 6a–6c). Two of his readings are stricter than the
+booklet: 4a has the forzando open and close „in gleicher Geschwindigkeit", and 6c has nine on-off
+pairs hold mezzoforte.
+
+**The roll.** No red Skalarolle carrying controls 2b to 7 has been scanned. The Licensee test roll
+carries them, and its instruction sheet numbers them 4 (§3) to 13 (§7); 2b is its test 8, 6b its
+test 12. Its own speed test (3-A, „with tempo set at 80, one minute should elapse between notes X
+and X") puts its two X 2239.9 mm apart, 37.33 mm/s, which is the red roll's 1462.7 mm per half
+minute at the 0.77 of a Licensee re-cut within half a percent; the Licensee keeps the red roll's
+time. Run at that speed, the controls give the durations a regulated T-100 had:
+
+| Movement | Treble | Bass | For comparison |
+| --- | --- | --- | --- |
+| slow crescendo, punch to hook (§3) | 2.52 s | 2.42 s | 2.5 s rest to hook (Brougher 2011); 1.3–1.4 s to mf drawn (Schmitz 1981, Bild 4) |
+| slow decrescendo, punch to rest (§3) | 2.85 s | 2.78 s | 2.0 s hook to open (Brougher 2011) |
+| mf to p with all three cancelled (2b) | under 0.48 s | under 0.57 s | |
+| ff to pp (§5) | under 0.87 s | under 0.97 s | 400 ms in midi2exp |
+
+**The regulated instrument.** `REGULATED` is the consensus with the six constants those screws and
+bores set turned until the booklet's controls pass (`src/t100/regulation.ts`; `npm run regulate`
+regenerates it), and nothing else changed: the exponent, the asymptotes, the hook, the inertia and
+the rebound are the consensus's, so a movement keeps the shape the drawn lines gave it and takes
+the time Welte asked of it. Run through the roll, the consensus misses §3 by up to 0.77 s (treble
+late) and 1.16 s (bass decrescendo early), stops 0.06 to 0.22 of the travel short of the hook in
+§4, and touches at the fifth punch of §6 instead of the sixth; 2b, §5 and 6b it passes. Regulated,
+throttle 98 runs 1.30 times faster in the treble and 0.86 times as fast in the bass, bore 100 0.92
+and 0.59 times, and the forzando valve takes a slower charge and a higher trip, which is what
+makes a short punch buy less than a long one.
+
+What the regulation does not do, and the controls test records: Hagmann's 4a, the forzando falling
+no faster than it rose, holds neither before nor after (the fall takes a third of the rise), though
+it could be regulated to as well; Hagmann's 6c cannot be, on the Licensee's quick pairs; and
+Hagmann's 7, the bellows closing „rasch" once the mezzoforte is released, the per-pulse sforzando
+of §4 does not do with any setting. The relay has one trip for its two valves, so the bore-20 trip
+moves the cancelling valve's too, and the third forzando-piano movement of §4 that trims bore 29 is
+not on the Licensee roll.

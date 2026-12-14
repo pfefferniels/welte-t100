@@ -1,6 +1,7 @@
 /**
- * The red Welte (T-100): the latching relay, the instruments it was fitted as,
- * and the readers for a SUPRA scan of one of its rolls.
+ * The red Welte (T-100): the latching relay, the instruments it was fitted as
+ * and the one it was regulated as, and the readers for a SUPRA scan of one of
+ * its rolls.
  *
  * Everything downstream of the relay is shared with the T-98 and lives at the
  * package root. The fitting that produced these instruments lives in `empirics/`
@@ -34,13 +35,17 @@ export { mezzoforteTravel, playbackParameters, travelBetweenRails } from "./play
 export {
   CONSENSUS,
   PRESETS,
+  REGULATED,
   instrumentOf,
   instrumentParameters,
   type HalfProvenance,
   type Instrument,
   type InstrumentChoice,
   type Provenance,
+  type RegulatedInstrument,
+  type Regulation,
   type RollNumber,
 } from "./instruments.ts";
+export { SCREWS, type Requirement, type Screw } from "./regulation.ts";
 export { runPedals, T100_PEDAL_EDGES, T100_PEDALS } from "./pedals.ts";
 export { pixels, pixelsPerInch, readRoll, RollTiming, type AxisChoice, type Roll } from "./timing.ts";
